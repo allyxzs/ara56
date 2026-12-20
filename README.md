@@ -43,6 +43,14 @@ O ARA 56 foi pensado para quem está estudando para um objetivo específico. Com
 
 No modo inicial, suas preferências, respostas, cartões e rascunhos são guardados no `localStorage` do navegador. Eles permanecem neste dispositivo. O cliente Supabase e as tabelas estão preparados como base para sincronização autenticada; configure o projeto e a autenticação antes de habilitar uma experiência multiusuário.
 
+## Testes
+
+Smoke tests e guardas (sintaxe do app, escape de texto do usuário, armazenamento local com tetos, Supabase desligado sem configuração e RLS por usuário em todas as tabelas):
+
+```bash
+npm test
+```
+
 ## Estrutura
 
 ```text
